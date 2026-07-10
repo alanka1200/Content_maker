@@ -1,0 +1,91 @@
+[
+  {
+    "id": "youtube/2026-07-10-primer-youtube",
+    "file": "youtube/2026-07-10-primer-youtube.md",
+    "title": "Пример: разбор темы на 10 минут",
+    "category": "youtube",
+    "platform": "youtube",
+    "status": "draft",
+    "date": "2026-07-10",
+    "image_prompt": "",
+    "related": "",
+    "timeline": [
+      {
+        "time": "0:00-0:30",
+        "text": "Вступление, обозначение проблемы",
+        "visual": "Говорящая голова на нейтральном фоне",
+        "effect": "Без эффектов",
+        "music": "Лёгкая подложка"
+      },
+      {
+        "time": "0:30-5:00",
+        "text": "Основная часть — разбор по пунктам",
+        "visual": "Скринкаст / инфографика на экране",
+        "effect": "Подписи ключевых тезисов",
+        "music": "Подложка тише"
+      }
+    ],
+    "body": "Черновой план видео, требует доработки."
+  },
+  {
+    "id": "video-prompts/2026-07-10-primer-prompt",
+    "file": "video-prompts/2026-07-10-primer-prompt.md",
+    "title": "Пример: промпт для Higgsfield",
+    "category": "video-prompt",
+    "platform": "",
+    "status": "published",
+    "date": "2026-07-10",
+    "image_prompt": "",
+    "related": "posts/2026-07-10-primer-post",
+    "timeline": null,
+    "body": "Cinematic shot, person waking up at sunrise, soft warm light through curtains, slow camera pan, shallow depth of field, calm and hopeful mood, 4k, photorealistic."
+  },
+  {
+    "id": "reels/2026-07-10-primer-reels",
+    "file": "reels/2026-07-10-primer-reels.md",
+    "title": "Пример: reels про утренний ритуал",
+    "category": "reels",
+    "platform": "instagram",
+    "status": "ready",
+    "date": "2026-07-10",
+    "image_prompt": "",
+    "related": "",
+    "timeline": [
+      {
+        "time": "0:00-0:03",
+        "text": "Ты просыпаешься и сразу берёшь телефон?",
+        "visual": "Крупный план руки, тянущейся к телефону на тумбочке",
+        "effect": "Резкий zoom-in",
+        "music": "Тревожный бит, нарастание"
+      },
+      {
+        "time": "0:03-0:08",
+        "text": "Вот что происходит с твоим мозгом в этот момент",
+        "visual": "Анимация мозга / инфографика поверх видео",
+        "effect": "Быстрые джамп-каты",
+        "music": "Тот же бит, чуть тише"
+      },
+      {
+        "time": "0:08-0:15",
+        "text": "Попробуй вместо этого: вода, растяжка, план на день",
+        "visual": "Смена кадра — человек делает эти три вещи",
+        "effect": "Плавные переходы, светлая цветокоррекция",
+        "music": "Спокойный, светлый трек"
+      }
+    ],
+    "body": "Общая идея: контраст между \"типичным утром\" и \"утром с ритуалом\"."
+  },
+  {
+    "id": "posts/2026-07-10-primer-post",
+    "file": "posts/2026-07-10-primer-post.md",
+    "title": "Пример: пост про продуктивность",
+    "category": "post",
+    "platform": "telegram",
+    "status": "draft",
+    "date": "2026-07-10",
+    "image_prompt": "Минималистичная иллюстрация человека за рабочим столом на рассвете, тёплый свет, плоский дизайн, пастельные тона",
+    "related": "",
+    "timeline": null,
+    "body": "Каждое утро начинается с одного и того же вопроса: с чего начать?\n\nВот три вещи, которые реально работают:\n1. Самое сложное — первым\n2. Телефон вне зоны видимости\n3. Один список, а не десять\n\nПопробуй хотя бы неделю — и напиши, что изменилось."
+  }
+]

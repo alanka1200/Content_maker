@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<title>Контент-хаб</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="header">
+      <h1>Контент-хаб</h1>
+      <div class="filters">
+        <div class="filter-row" id="category-filters"></div>
+        <div class="filter-row" id="status-filters"></div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="list-pane" id="list-pane">
+        <ul class="item-list" id="item-list"></ul>
+        <p class="empty" id="empty-msg" hidden>Ничего не найдено по этому фильтру.</p>
+      </section>
+
+      <section class="detail-pane" id="detail-pane">
+        <button class="back-btn" id="back-btn" hidden>&larr; Назад к списку</button>
+        <div id="detail-content" class="detail-content">
+          <p class="placeholder">Выбери элемент слева, чтобы увидеть содержимое.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

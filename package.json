@@ -1,0 +1,13 @@
+{
+  "name": "content-hub",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "new": "node scripts/new.js",
+    "build": "node scripts/build.js",
+    "publish": "node scripts/build.js && git add -A && git commit -m \"content update\" && git push"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  }
+}
