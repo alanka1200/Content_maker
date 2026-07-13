@@ -7,7 +7,17 @@
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div id="app" class="app">
+  <div id="gate" class="gate">
+    <form id="gate-form" class="gate-form">
+      <h1>Контент-хаб</h1>
+      <p>Введи пароль для доступа</p>
+      <input type="password" id="gate-password" autocomplete="current-password" placeholder="Пароль" />
+      <button type="submit">Войти</button>
+      <p id="gate-error" class="gate-error" hidden>Неверный пароль</p>
+    </form>
+  </div>
+
+  <div id="app" class="app" hidden>
     <header class="header">
       <h1>Контент-хаб</h1>
       <p class="subtitle">Личная картотека контента — выбери элемент и скопируй нужный текст</p>

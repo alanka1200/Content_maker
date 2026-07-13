@@ -26,6 +26,62 @@
 
 * { box-sizing: border-box; }
 
+.gate {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--bg);
+}
+
+.gate-form {
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.gate-form h1 {
+  font-size: 22px;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.gate-form p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin: 0 0 16px;
+}
+
+.gate-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.gate-form button {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  border: none;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gate-error {
+  color: #e5484d;
+  margin: 12px 0 0;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;

@@ -1,3 +1,37 @@
+const SITE_PASSWORD = 'hub-2026-alan';
+const AUTH_KEY = 'content-hub-auth';
+
+const gateEl = document.getElementById('gate');
+const gateForm = document.getElementById('gate-form');
+const gatePasswordInput = document.getElementById('gate-password');
+const gateError = document.getElementById('gate-error');
+const appEl = document.getElementById('app');
+
+function checkAuth() {
+  if (localStorage.getItem(AUTH_KEY) === 'ok') {
+    unlock();
+  }
+}
+
+function unlock() {
+  localStorage.setItem(AUTH_KEY, 'ok');
+  gateEl.hidden = true;
+  appEl.hidden = false;
+  init();
+}
+
+gateForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (gatePasswordInput.value === SITE_PASSWORD) {
+    gateError.hidden = true;
+    unlock();
+  } else {
+    gateError.hidden = false;
+  }
+});
+
+checkAuth();
+
 const CATEGORY_LABELS = {
   post: 'Посты',
   reels: 'Reels/Shorts',
@@ -249,13 +283,15 @@ backBtn.addEventListener('click', () => {
   app.classList.remove('detail-open');
 });
 
-fetch('data.json')
-  .then((r) => r.json())
-  .then((data) => {
-    allItems = data;
-    buildFilters();
-    renderList();
-  })
-  .catch((err) => {
-    detailContent.innerHTML = `<p class="placeholder">Не удалось загрузить data.json: ${err}</p>`;
-  });
+function init() {
+  fetch('data.json')
+    .then((r) => r.json())
+    .then((data) => {
+      allItems = data;
+      buildFilters();
+      renderList();
+    })
+    .catch((err) => {
+      detailContent.innerHTML = `<p class="placeholder">Не удалось загрузить data.json: ${err}</p>`;
+    });
+}
