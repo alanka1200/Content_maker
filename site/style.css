@@ -43,15 +43,40 @@ body {
 }
 
 .header h1 {
-  margin: 0 0 12px;
+  margin: 0 0 4px;
   font-size: 20px;
+}
+
+.subtitle {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.filter-group {
+  margin-bottom: 10px;
+}
+
+.filter-caption {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
 }
 
 .filter-row {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 6px;
+}
+
+.item-count {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
 }
 
 .filter-btn {
@@ -92,11 +117,26 @@ body {
 }
 
 .item-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   padding: 12px;
   border-radius: var(--radius);
   cursor: pointer;
   margin-bottom: 6px;
   border: 1px solid transparent;
+}
+
+.item-card-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-card-chevron {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  opacity: 0.6;
 }
 
 .item-card:hover {
@@ -144,6 +184,7 @@ body {
   flex: 1;
   padding: 20px;
   overflow-y: auto;
+  background: var(--surface);
 }
 
 .placeholder {
@@ -175,7 +216,7 @@ body {
 }
 
 .field {
-  background: var(--surface);
+  background: var(--bg);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 14px;
@@ -199,7 +240,7 @@ body {
 
 .copy-btn {
   border: 1px solid var(--border);
-  background: var(--bg);
+  background: var(--surface);
   color: var(--text);
   padding: 4px 10px;
   border-radius: 8px;

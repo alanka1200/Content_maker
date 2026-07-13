@@ -23,6 +23,10 @@ const detailContent = document.getElementById('detail-content');
 const backBtn = document.getElementById('back-btn');
 const categoryFiltersEl = document.getElementById('category-filters');
 const statusFiltersEl = document.getElementById('status-filters');
+const itemCountEl = document.getElementById('item-count');
+
+const CHEVRON_SVG =
+  '<svg class="item-card-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>';
 
 function buildFilters() {
   const categories = ['all', ...Object.keys(CATEGORY_LABELS)];
@@ -72,16 +76,27 @@ function filteredItems() {
 function renderList() {
   const items = filteredItems();
   emptyMsg.hidden = items.length > 0;
+  itemCountEl.textContent = items.length
+    ? `${items.length} ${pluralize(items.length)}`
+    : '';
+
+  if (!items.find((i) => i.id === activeId)) {
+    activeId = items.length ? items[0].id : null;
+  }
+
   listEl.innerHTML = items
     .map(
       (item) => `
     <li class="item-card${item.id === activeId ? ' active' : ''}" data-id="${item.id}">
-      <div class="item-title">${escapeHtml(item.title)}</div>
-      <div class="item-meta">
-        <span class="badge ${item.status}">${STATUS_LABELS[item.status] || item.status}</span>
-        <span>${CATEGORY_LABELS[item.category] || item.category}</span>
-        <span>${item.date || ''}</span>
+      <div class="item-card-main">
+        <div class="item-title">${escapeHtml(item.title)}</div>
+        <div class="item-meta">
+          <span class="badge ${item.status}">${STATUS_LABELS[item.status] || item.status}</span>
+          <span>${CATEGORY_LABELS[item.category] || item.category}</span>
+          <span>${item.date || ''}</span>
+        </div>
       </div>
+      ${CHEVRON_SVG}
     </li>`
     )
     .join('');
@@ -94,6 +109,16 @@ function renderList() {
       app.classList.add('detail-open');
     });
   });
+
+  renderDetail();
+}
+
+function pluralize(n) {
+  const mod10 = n % 10;
+  const mod100 = n % 100;
+  if (mod10 === 1 && mod100 !== 11) return 'элемент';
+  if ([2, 3, 4].includes(mod10) && ![12, 13, 14].includes(mod100)) return 'элемента';
+  return 'элементов';
 }
 
 function renderDetail() {
