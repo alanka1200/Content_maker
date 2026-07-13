@@ -5,9 +5,14 @@
   "scripts": {
     "new": "node scripts/new.js",
     "build": "node scripts/build.js",
-    "publish": "node scripts/build.js && git add -A && git commit -m \"content update\" && git push"
+    "publish": "node scripts/build.js && git add -A && git commit -m \"content update\" && git push",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "dependencies": {
     "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.110.0"
   }
 }
